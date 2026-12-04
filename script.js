@@ -257,7 +257,7 @@ function posterFallback(movie) {
 const decadeLabel = d => `Anni '${String(d).slice(2)}`;
 d3.select('#film-gallery').append('div').attr('class','film-gallery-track').selectAll('article').data([...movies, ...movies]).join('article').attr('class','film-card').html(m=>`<img src="${posterUrl(m)}" alt="Copertina di ${m.title}" loading="lazy"><div class="film-card-copy"><h3>${m.title}</h3><p>${m.year} · ${m.director}</p></div>`);
 
-const AUDIO_URL = 'https://giorgiadeangelis38-blip.github.io/il-cinema-dagli-anni-70-ai-90/colonna-sonora.mp3';
+const AUDIO_URL = 'https://raw.githubusercontent.com/giorgiadeangelis38-blip/il-cinema-dagli-anni-70-ai-90/main/colonna-sonora.mp3';
 const musicButton = document.querySelector('#music-toggle');
 let navMusicButton = null;
 let musicOn = false;

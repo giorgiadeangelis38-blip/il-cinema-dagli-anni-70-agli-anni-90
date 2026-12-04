@@ -12,14 +12,12 @@
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
-  display: inline-block;
+  display: inline;
   white-space: nowrap;
-  font-size: clamp(15px, 4.35vw, 52px);
+  font-size: clamp(14px, 3.5vw, 40px);
   letter-spacing: -0.04em;
-  max-width: 100%;
 }
 
-}
 
 }
 

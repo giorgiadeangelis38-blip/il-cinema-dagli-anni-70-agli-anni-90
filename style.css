@@ -6,25 +6,18 @@
 
 /* Titolo centrato, leggibile e proporzionato sia sopra i 1500px che su smartphone */
 
-.hero h1 em{
-
-font-style:normal;
-
-background:linear-gradient(90deg,var(--gold),var(--rose),var(--magenta));
-
-background-clip:text;
-
--webkit-background-clip:text;
-
-color:transparent;
-
-display:inline;
-
-white-space:normal;
-
-overflow-wrap:break-word;
-
-max-width:100%;
+.hero h1 em {
+  font-style: normal;
+  background: linear-gradient(90deg, var(--gold), var(--rose), var(--magenta));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  display: inline-block;
+  white-space: nowrap;
+  font-size: clamp(15px, 4.35vw, 52px);
+  letter-spacing: -0.04em;
+  max-width: 100%;
+}
 
 }
 
